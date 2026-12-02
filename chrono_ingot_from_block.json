@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "krator:chrono_block"
+    }
+  ],
+  "result": {
+    "item": "krator:chrono_ingot",
+    "count": 9
+  }
+}

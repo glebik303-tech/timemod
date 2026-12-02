@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "krator:chrono_ore",
+    "krator:chrono_stone",
+    "krator:clockwork_bricks",
+    "krator:chrono_block",
+    "krator:portal_frame"
+  ]
+}

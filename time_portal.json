@@ -1,0 +1,11 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "krator:block/time_portal"
+    },
+    "axis=z": {
+      "model": "krator:block/time_portal",
+      "y": 90
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "ingredient": {
+    "item": "krator:chrono_ore"
+  },
+  "result": "krator:chrono_ingot",
+  "experience": 1.0,
+  "cookingtime": 200
+}
